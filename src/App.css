@@ -1,0 +1,54 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #d02525;
+  margin: 0;
+  color: #0b0a0a;
+}
+
+header {
+  background: #222;
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a.active {
+  border-bottom: 2px solid #ff9800;
+}
+
+.page-container {
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.movie-list {
+  list-style: none;
+  padding: 0;
+}
+
+.movie-list li {
+  margin: 10px 0;
+}
+
+.director-block,
+.actor-block {
+  margin-bottom: 20px;
+}
+
+.movie-details {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,76 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #0a0808;
+}
+
+nav {
+  padding: 15px 20px;
+  background-color: #217ad4;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ececf1;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+nav a.active,
+nav a:hover {
+  color: #f1c40f;
+}
+
+.page-container {
+  padding: 20px;
+}
+
+.movie-card {
+  border: 1px solid #c62222;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: rgb(64, 3, 3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(179, 5, 5, 0.1);
+}
+
+.movie-card h2 {
+  margin: 0 0 5px 0;
+}
+
+.genres span {
+  margin-right: 5px;
+  padding: 3px 6px;
+  background-color: #ecf0f1;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+
+.movie-list {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.article-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
